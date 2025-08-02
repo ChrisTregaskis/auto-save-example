@@ -1,0 +1,30 @@
+{
+  "status": 200,
+  "data": {
+    "user": {
+      "id": "12345",
+      "name": "John Doe",
+      "email": "john.doe@example.com"
+    },
+    "preferences": {
+      "notifications": {
+        "product": [
+          {
+            "id": "67890",
+            "code": "5GChip",
+            "name": "5G Network Chip",
+            "description": "A high-speed 5G network chip for mobile devices.",
+            "type": "chip",
+            "notificationTypes": [
+              "Product Change Notification",
+              "Product Discontinuation Notification",
+              "Errata",
+              "Security Advisory",
+              "Certifications"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
